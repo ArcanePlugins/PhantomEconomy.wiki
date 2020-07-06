@@ -1,15 +1,15 @@
 # Warning!
 This wiki page is for Phantom Economy v.2, an unreleased version which is in deep development. None of this information applies to Phantom Economy v.1, which you are most likely running.
 
-
 ***
-
 
 ## Running a MySQL database and a Bungee-Cord network?
 
 You might find this guide useful. Here, I'll walk you through how to synchronize specific account type data across servers.
 
 For example, if you wanted all servers to share Player Account information (global), but keep Non Player Account and Bank Account information per-server (local).
+
+***
 
 ## Before we get started
 
@@ -19,6 +19,9 @@ Ensure:
 
 * Each server is using the same MySQL database, unless you want none of the data to sync at all
 
+***
+
+Now, onto the guide...
 ## How to make balances synchronize from Server 1 to Server 2, vice versa. Also, how to make balances **not** synchronize from Server 1 to Server 2, vice versa.
 
 ### Explanation
