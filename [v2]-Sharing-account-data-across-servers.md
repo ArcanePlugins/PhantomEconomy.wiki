@@ -17,6 +17,9 @@ Ensure:
 
 * For each currency you want to sync across Server 1, Server 2 and so on, **ensure they share the same name and default balance**, otherwise, a) they will not synchronize, and/or b) some users will be disadvantaged depending on if they joined the server with the lower default balance.
 
+* If server1 is sharing the same table name for PlayerAccounts as server2 but server2 doesn't have the same currencies as server1, then the currencies missing from both servers won't sync.
+  * If you want 'tokens' to sync on both servers, make sure you add the tokens currency to both servers' settings files. Otherwise, if you wanted it only on server1 but not server2, don't have a 'tokens' currency on server2.
+
 * Each server is using the same MySQL database, unless you want none of the data to sync at all
 
 ***
